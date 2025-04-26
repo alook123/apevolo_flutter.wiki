@@ -1,8 +1,7 @@
-Welcome to the apevolo_flutter wiki!
 # 欢迎来到 ApeVolo Flutter Wiki
 
 <div align="center">
-  <img src="assets/image/logo.png" alt="Logo" width="100" height="100">
+  <img src="assets/images/logo.png" alt="Logo" width="100" height="100">
 </div>
 
 欢迎来到ApeVolo Flutter项目的Wiki！这里提供了关于项目的详细文档、指南和参考信息，帮助您了解、使用和贡献该项目。
@@ -14,29 +13,34 @@ ApeVolo Flutter是ApeVolo企业管理系统的跨平台客户端应用，基于F
 ## 📚 Wiki导航
 
 ### 🚀 入门指南
+
 - [项目概述](项目概述)
 - [开发环境设置](开发环境设置)
 - [构建与运行](构建与运行)
 
 ### 📖 开发文档
+
 - [项目结构](项目结构)
 - [架构设计](架构设计)
 - [技术栈](技术栈)
 - [代码规范](代码规范)
 
 ### 📋 功能模块
+
 - [认证与授权](认证与授权)
 - [用户管理](用户管理)
 - [菜单与导航](菜单与导航)
 - [权限控制](权限控制)
 
 ### 🔧 进阶主题
+
 - [API集成](API集成)
 - [国际化](国际化)
 - [主题定制](主题定制)
 - [性能优化](性能优化)
 
 ### 🧪 测试与部署
+
 - [测试指南](测试指南)
 - [部署流程](部署流程)
 - [持续集成](持续集成)
